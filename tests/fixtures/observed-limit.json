@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-26T09:32:25.780Z",
+  "type": "event_msg",
+  "payload": {
+    "type": "task_complete",
+    "error": {
+      "message": "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 7:03 PM.",
+      "codex_error_info": "usage_limit_exceeded"
+    }
+  }
+}

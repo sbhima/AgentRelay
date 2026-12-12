@@ -1,0 +1,15 @@
+.runs/
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+.build-env/
+
+# Local manual runs and macOS metadata
+/user_test_filder/
+.DS_Store
+.env
+.env.*

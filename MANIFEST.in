@@ -1,0 +1,11 @@
+include README.md codex-agent-loop-design.md
+recursive-include docs *.md
+recursive-include examples *.md
+recursive-include scripts *.py
+recursive-include tests *.py *.json
+prune .runs
+prune .venv
+prune .build-env
+prune dist
+prune build
+global-exclude __pycache__ *.py[cod] .DS_Store
